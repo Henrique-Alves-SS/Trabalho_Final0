@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="../img/logo_upf.png">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <title>Página Principal</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark py-3 b">
+            <div class="container-fluid">
+                <a class="navbar-brand text-danger fs-3 fw-bold" href="index.html">Cinetroop</a>
+                <button class="navbar-toggler btn-outline-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon text-light"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastrar_evento.html">Faça o Pedido de Um Filme</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="fazer_inscricao.html">Ingressos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre.html">Sobre</a>
+                        </li>
+                    </ul>
+                    
+                    <form class="d-flex" role="search" onsubmit="return false;">
+                        <input id="campo-pesquisa" class="form-control me-2" type="search" placeholder="Pesquisar Filme..." aria-label="Search">
+                        <button class="btn btn-outline-light me-2" type="button" id="btn-limpar-pesquisa">Limpar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main >
+        <!-- SEÇÃO DO BANNER -->
+        <section class="w-100 banner d-flex align-items-center">
+            <div class="container d-flex justify-content-center align-items-center">
+                <h1 class="text-danger font-900 text-center" style="font-size: 5rem; background-color: rgba(75, 75, 75, 0);">CINETROOP</h1>
+            </div>
+        </section>
+        <!-- SESSÃO DOS EVENTOS -->
+        <div class="row w-100 d-flex justify-content-center pt-3 pb-3 ">
+            <h1 class="titulo text-center">Em Cartas:</h1>
+        </div>
+        <section class="container container-eventos pt-5">
+            <div class="row justify-content-center" id="lista-eventos">
+            <!-- Evento 1 -->
+            <div class="col-12 col-md-8 col-lg-6 coluna-evento card border-0 p-0 bg-transparent mb-4"
+                 data-id="1"
+                 data-titulo="Star wars: A vingança dos Sith"
+                 data-descricao="A guerra se aproxima do fim enquanto Anakin Skywalker é seduzido pelo lado sombrio."
+                 data-local="Desconhecido">
+                <div class="card-body p-4">
+                <img class="img-evento w-100" src="../img/evento1.jpg" alt="Evento 01" style="height:auto; border-radius:8px;">
+                <h3 class="mt-3">
+                    Star wars: A vingança dos Sith
+                </h3>
+                <p>A guerra se aproxima do fim enquanto Anakin Skywalker é seduzido pelo lado sombrio, tornando-se Darth Vader. Obi-Wan tenta impedir a queda da República em um confronto que mudará para sempre o destino da galáxia. </p>
+                <div class="d-flex w-100 justify-content-end mt-2">
+                    <a href="" class="btn btn-info me-2">Detalhes</a>
+                    <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito" data-id="1">☆</button>
+                    <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Evento 2 -->
+            <div class="col-12 col-md-8 col-lg-6 coluna-evento card border-0 p-0 bg-transparent mb-4"
+                 data-id="2"
+                 data-titulo="Pecadores"
+                 data-descricao="Dois irmãos gêmeos regressam à sua cidade natal e despertam forças sobrenaturais."
+                 data-local="Desconhecido">
+                <div class="card-body p-4">
+                <img class="img-evento w-100" src="../img/evento2.jpg" alt="Evento 02" style="height:auto; border-radius:8px;">
+                <h3 class="mt-3">
+                    Pecadores
+                </h3>
+                <p>Dois irmãos gêmeos regressam à sua cidade natal na década de 1930, após esforços para deixar o passado para trás. Mas ao abrirem um clube de blues, eles despertam forças sobrenaturais e confrontam um mal antigo que ameaça toda a comunidade. </p>
+                <div class="d-flex w-100 justify-content-end mt-2">
+                    <a href="" class="btn btn-info me-2">Detalhes</a>
+                    <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito" data-id="2">☆</button>
+                    <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Evento 3 -->
+            <div class="col-12 col-md-8 col-lg-6 coluna-evento card border-0 p-0 bg-transparent mb-4"
+                 data-id="3"
+                 data-titulo="Vingadores: Ultimato"
+                 data-descricao="Após o estalo de Thanos dizimar metade do universo, os Vingadores sobreviventes se unem."
+                 data-local="Desconhecido">
+                <div class="card-body p-4">
+                <img class="img-evento w-100" src="../img/evento12.jpg" alt="Evento 03" style="height:auto; border-radius:8px;">
+                <h3 class="mt-3">
+                    Vingadores: Ultimato
+                </h3>
+                <p>Após o estalo de Thanos dizimar metade do universo, os Vingadores sobreviventes se unem para uma última e desesperada missão: reverter a tragédia e enfrentar o Titã Louco em um confronto final que decidirá o destino de toda a humanidade. </p>
+                <div class="d-flex w-100 justify-content-end mt-2">
+                    <a href="https://phpconference.com.br" class="btn btn-info me-2">Detalhes</a>
+                    <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito" data-id="3">☆</button>
+                    <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Evento 4 -->
+            <div class="col-12 col-md-8 col-lg-6 coluna-evento card border-0 p-0 bg-transparent mb-4"
+                 data-id="4"
+                 data-titulo="Senhor dos Anéis: A Sociedade do Anel"
+                 data-descricao="Quando o jovem hobbit Frodo herda um anel capaz de dominar toda a Terra-média."
+                 data-local="Desconhecido">
+                <div class="card-body p-4">
+                <img class="img-evento w-100" src="../img/evento13.jpg" alt="Evento 04" style="height:auto; border-radius:8px;">
+                <h3 class="mt-3">
+                    Senhor dos Anéis: A Sociedade do Anel
+                </h3>
+                <p>Quando o jovem hobbit Frodo herda um anel capaz de dominar toda a Terra-média, ele parte em uma jornada perigosa para destruí-lo. Ao seu lado, uma sociedade formada por hobbits, homens, um mago, um elfo e um anão enfrenta as forças sombrias de Sauron para impedir que o mal triunfe. </p>
+                <div class="d-flex w-100 justify-content-end mt-2">
+                    <a href="" class="btn btn-info me-2">Detalhes</a>
+                    <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito" data-id="4">☆</button>
+                    <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+        <section class="w-100 banner-2 align-items-center">
+        </section>
+    </main>
+    <footer class="bg-dark text-white d-flex justify-content-center py-3">
+        <p>Cinetroop Oficial</p>
+    </footer>
+
+    <script>
+    // Pesquisa e Favoritos simples (localStorage)
+    (function(){
+        const campo = document.getElementById('campo-pesquisa');
+        const btnLimpar = document.getElementById('btn-limpar-pesquisa');
+        const lista = document.getElementById('lista-eventos');
+        const storageKey = 'cinetroop_favoritos';
+
+        function carregarFavoritos(){
+            try {
+                const raw = localStorage.getItem(storageKey);
+                return raw ? JSON.parse(raw) : [];
+            } catch { return []; }
+        }
+
+        function salvarFavoritos(arr){
+            localStorage.setItem(storageKey, JSON.stringify(arr));
+        }
+
+        function atualizarBotoesFavorito(){
+            const favs = carregarFavoritos();
+            document.querySelectorAll('.btn-favorito').forEach(btn => {
+                const id = btn.dataset.id;
+                if(favs.includes(id)){
+                    btn.textContent = '★';
+                    btn.classList.remove('btn-outline-warning');
+                    btn.classList.add('btn-warning');
+                } else {
+                    btn.textContent = '☆';
+                    btn.classList.remove('btn-warning');
+                    btn.classList.add('btn-outline-warning');
+                }
+            });
+        }
+
+        function toggleFavorito(id){
+            const favs = carregarFavoritos();
+            const idx = favs.indexOf(id);
+            if(idx === -1) favs.push(id);
+            else favs.splice(idx,1);
+            salvarFavoritos(favs);
+            atualizarBotoesFavorito();
+        }
+
+        // evento de clique nos botões de favorito
+        lista.addEventListener('click', function(e){
+            const btn = e.target.closest('.btn-favorito');
+            if(!btn) return;
+            const id = btn.dataset.id;
+            if(!id) return;
+            toggleFavorito(id);
+        });
+
+        // pesquisa: filtra por título, descrição, local
+        function filtrar(){
+            const q = (campo.value || '').trim().toLowerCase();
+            document.querySelectorAll('.coluna-evento').forEach(card => {
+                const titulo = (card.dataset.titulo || '').toLowerCase();
+                const desc = (card.dataset.descricao || '').toLowerCase();
+                const local = (card.dataset.local || '').toLowerCase();
+                const match = !q || titulo.includes(q) || desc.includes(q) || local.includes(q);
+                card.style.display = match ? '' : 'none';
+            });
+        }
+
+        campo.addEventListener('input', filtrar);
+        btnLimpar.addEventListener('click', function(){
+            campo.value = '';
+            filtrar();
+            campo.focus();
+        });
+
+        // inicialização
+        atualizarBotoesFavorito();
+        filtrar();
+    })();
+    </script>
+
+    <script src="../js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
